@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Why Us — How Good Software Wins Customers",
+  title: "Why Us — How Elite Software Engineering Wins Customers",
   description:
     "Discover the engineering philosophy behind Ganesh NexGen Solutions: frictionless buying journeys, authentic social proof, sub-second performance, and always-on lead capture.",
+  keywords: [
+    "why Ganesh NexGen Solutions",
+    "software engineering philosophy",
+    "conversion-focused web development",
+    "sub-second Next.js speed",
+    "B2B digital advantage",
+  ],
   alternates: {
     canonical: "/why-us",
   },

@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Selected Work & Engineering Portfolio",
+  title: "Selected Work & Engineering Portfolio — Software & Web Projects",
   description:
-    "Explore production projects shipped by Ganesh NexGen Solutions: bespoke ERP platforms, lightning-fast web apps, AI bots, and custom e-commerce stores.",
+    "Explore live production websites, custom software, and AI systems shipped by Ganesh NexGen Solutions: Magical Noodles, bespoke web apps, WhatsApp automation bots, and fast commercial storefronts.",
+  keywords: [
+    "Ganesh NexGen portfolio",
+    "web development portfolio India",
+    "Next.js live projects",
+    "custom software showcase",
+    "production case studies",
+    "Magical Noodles web app",
+  ],
   alternates: {
     canonical: "/work",
   },
@@ -29,10 +37,57 @@ export const metadata: Metadata = {
   },
 };
 
+const workJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://ganeshnexgen.website/work#webpage",
+  url: "https://ganeshnexgen.website/work",
+  name: "Selected Work & Production Portfolio — Ganesh NexGen Solutions",
+  description: "Live production software, websites, and automated AI systems built by Ganesh NexGen Solutions.",
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Magical Noodles",
+        url: "https://magicalnoodles.vercel.app",
+        description: "Modern fast-casual dining experience with interactive digital menu, sub-second speed, and fast mobile ordering.",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Peakoo Creative Studio",
+        description: "High-converting creative agency portfolio with fluid Next.js motion and sub-second inbound lead capture.",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Bezawada Fleet Mobility",
+        description: "Instant 1-tap WhatsApp booking portal for 24/7 self-drive and chauffeur fleet reservations.",
+      },
+      {
+        "@type": "ListItem",
+        position: 4,
+        name: "Dial-A-Septic 24/7 Emergency Dispatch",
+        description: "Hyper-fast emergency dispatch portal dominating local search with 1-tap WhatsApp location sharing.",
+      },
+    ],
+  },
+};
+
 export default function WorkLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(workJsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

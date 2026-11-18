@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Case Studies & Client ROI",
+  title: "Case Studies & Client ROI — Measurable Engineering Impact",
   description:
-    "In-depth case studies showcasing how Ganesh NexGen Solutions increased inbound leads by 2.4x, automated WhatsApp bookings, and replaced manual operations.",
+    "Real data and technical case studies: See how Ganesh NexGen Solutions increased direct mobile orders by +45%, automated 70%+ WhatsApp bookings, and replaced manual operations.",
+  keywords: [
+    "Ganesh NexGen case studies",
+    "software engineering ROI",
+    "web development conversion results",
+    "WhatsApp booking automation case study",
+    "Next.js performance results",
+  ],
   alternates: {
     canonical: "/case-studies",
   },
@@ -29,10 +36,42 @@ export const metadata: Metadata = {
   },
 };
 
+const caseStudiesJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://ganeshnexgen.website/case-studies#webpage",
+  url: "https://ganeshnexgen.website/case-studies",
+  name: "Client Case Studies & Engineering Impact — Ganesh NexGen Solutions",
+  description: "Real data, architecture breakdowns, and conversion results delivered by Ganesh NexGen Solutions.",
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: [
+      {
+        "@type": "Article",
+        position: 1,
+        headline: "Interactive digital dining menu saving 28% in aggregator commissions",
+        description: "Built a vibrant visual ordering web app with interactive food cards, real-time kitchen availability, and direct UPI checkout.",
+        author: {
+          "@type": "Organization",
+          name: "Ganesh NexGen Solutions",
+        },
+      },
+    ],
+  },
+};
+
 export default function CaseStudiesLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudiesJsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

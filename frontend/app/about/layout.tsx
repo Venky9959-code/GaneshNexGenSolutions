@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us — Software Architects & AI Engineers",
+  title: "About Us — Software Architects & AI Automation Engineers",
   description:
-    "Meet the founders and software engineers behind Ganesh NexGen Solutions. Dedicated to sub-second page speeds, clean software architecture, and automated AI workflows.",
+    "Meet the founders and software engineers behind Ganesh NexGen Solutions in Hyderabad, India. Dedicated to sub-second Next.js page speeds, clean software architecture, and automated AI workflows.",
+  keywords: [
+    "about Ganesh NexGen Solutions",
+    "software engineers Hyderabad",
+    "Venkateswararao Banavathu",
+    "Next.js architects India",
+    "AI automation specialists",
+    "custom software founders",
+  ],
   alternates: {
     canonical: "/about",
   },
@@ -29,10 +37,46 @@ export const metadata: Metadata = {
   },
 };
 
+const aboutJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": "https://ganeshnexgen.website/about#webpage",
+  url: "https://ganeshnexgen.website/about",
+  name: "About Ganesh NexGen Solutions",
+  description: "Meet the founders and software architects behind Ganesh NexGen Solutions.",
+  mainEntity: {
+    "@type": "Organization",
+    name: "Ganesh NexGen Solutions",
+    url: "https://ganeshnexgen.website",
+    founder: [
+      {
+        "@type": "Person",
+        name: "Venkateswararao Banavathu",
+        jobTitle: "Founder — Strategy & Software Architecture",
+        description: "Specialized in sub-second Next.js page speeds, clean software architecture, and custom cloud ERP systems.",
+      },
+      {
+        "@type": "Person",
+        name: "Ganesh",
+        jobTitle: "Founder — Tech & AI Engineering",
+        description: "Full-stack engineer specializing in autonomous 24/7 AI WhatsApp bots and high-throughput web systems.",
+      },
+    ],
+  },
+};
+
 export default function AboutLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

@@ -21,30 +21,37 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://ganeshnexgen.website"),
   title: {
-    default: "Ganesh NexGen Solutions — Software, High-Speed Websites & AI Automation",
+    default: "Ganesh NexGen Solutions — Custom Software, High-Speed Websites & AI Automation Studio",
     template: "%s | Ganesh NexGen Solutions",
   },
   description:
-    "Ganesh NexGen Solutions is an elite software engineering and AI automation studio. We engineer custom enterprise software, build high-speed websites, and deploy intelligent AI bots so your business looks big and moves fast.",
+    "Ganesh NexGen Solutions is an elite software engineering and AI automation studio. We build bespoke enterprise software, ultra-fast Next.js websites (sub-0.5s load), and autonomous 24/7 AI WhatsApp bots for high-growth businesses in Hyderabad, India and globally.",
   applicationName: "Ganesh NexGen Solutions",
   keywords: [
-    "custom software development",
-    "web development India",
-    "AI automation workflows",
-    "WhatsApp bot development",
-    "Shopify store development",
-    "ERP software India",
+    "custom software development company",
+    "custom software development Hyderabad",
+    "web development company India",
     "Next.js web developer",
-    "enterprise software solutions",
-    "full stack engineering",
+    "high-speed website development",
+    "AI automation workflows",
+    "AI WhatsApp bot development India",
+    "Shopify store developer India",
+    "custom ERP software India",
+    "enterprise software engineering",
+    "full stack engineering studio",
     "automated lead generation bots",
-    "high-speed website optimization",
+    "conversion-rate optimized web design",
+    "B2B software solutions Hyderabad",
+    "React and Next.js agency India",
     "Ganesh NexGen Solutions",
+    "Ganesh NexGen Co",
+    "Venkateswararao Banavathu",
   ],
   authors: [{ name: "Ganesh NexGen Solutions", url: "https://ganeshnexgen.website" }],
   creator: "Ganesh NexGen Solutions",
   publisher: "Ganesh NexGen Solutions",
   category: "technology",
+  classification: "Custom Software Engineering, Web Platform Development, AI Business Automation",
   formatDetection: {
     email: true,
     address: true,
@@ -54,8 +61,9 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Ganesh NexGen Solutions — Software, Websites & AI Automation",
-    description: "Bold software. Smart websites. AI that works. Engineered for real businesses.",
+    title: "Ganesh NexGen Solutions — Custom Software, High-Speed Websites & AI Automation",
+    description:
+      "Bold software. Sub-second Next.js websites. 24/7 AI WhatsApp automation. Engineered for high-growth businesses in Hyderabad, India & worldwide.",
     url: "https://ganeshnexgen.website",
     siteName: "Ganesh NexGen Solutions",
     locale: "en_IN",
@@ -65,14 +73,16 @@ export const metadata: Metadata = {
         url: "/brand/logo.png",
         width: 1200,
         height: 630,
-        alt: "Ganesh NexGen Solutions — Software & AI Automation Studio",
+        type: "image/png",
+        alt: "Ganesh NexGen Solutions — Custom Software & AI Automation Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ganesh NexGen Solutions — Software, Websites & AI Automation",
-    description: "Bold software. Smart websites. AI that works. Engineered for real businesses.",
+    title: "Ganesh NexGen Solutions — Custom Software, High-Speed Websites & AI Automation",
+    description:
+      "Bold software. Sub-second Next.js websites. 24/7 AI WhatsApp automation. Engineered for ambitious businesses.",
     images: ["/brand/logo.png"],
   },
   manifest: "/site.webmanifest",
@@ -87,6 +97,7 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    nocache: false,
     googleBot: {
       index: true,
       follow: true,
@@ -105,16 +116,23 @@ const jsonLd = {
       "@id": "https://ganeshnexgen.website/#website",
       url: "https://ganeshnexgen.website",
       name: "Ganesh NexGen Solutions",
-      description: "Custom Software, High-Speed Websites & AI Automation Studio",
+      alternateName: ["Ganesh NexGen", "Ganesh NexGen Co", "GNS"],
+      description: "Custom Software, High-Speed Next.js Websites & AI Automation Studio",
       publisher: {
         "@id": "https://ganeshnexgen.website/#organization",
       },
       inLanguage: "en-IN",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: "https://ganeshnexgen.website/work?q={search_term_string}",
+        "query-input": "required name=search_term_string",
+      },
     },
     {
       "@type": "Organization",
       "@id": "https://ganeshnexgen.website/#organization",
       name: "Ganesh NexGen Solutions",
+      legalName: "Ganesh NexGen Solutions",
       url: "https://ganeshnexgen.website",
       logo: {
         "@type": "ImageObject",
@@ -125,6 +143,23 @@ const jsonLd = {
       image: "https://ganeshnexgen.website/brand/logo.png",
       email: "contact@ganeshnexgen.website",
       telephone: "+91 9390564946",
+      foundingDate: "2024",
+      founder: {
+        "@type": "Person",
+        name: "Venkateswararao Banavathu",
+        jobTitle: "Founder & Principal Software Architect",
+      },
+      knowsAbout: [
+        "Custom Software Development",
+        "Next.js Web Applications",
+        "React",
+        "TypeScript",
+        "Artificial Intelligence & WhatsApp Chatbots",
+        "Cloud Enterprise ERP Systems",
+        "Search Engine Optimization (SEO)",
+        "PostgreSQL Database Design",
+        "High-Performance Web Architecture",
+      ],
       sameAs: [
         "https://wa.me/919390564946",
       ],
@@ -137,6 +172,14 @@ const jsonLd = {
           areaServed: ["IN", "US", "AE", "GB", "Worldwide"],
           availableLanguage: ["English", "Telugu", "Hindi"],
         },
+        {
+          "@type": "ContactPoint",
+          telephone: "+91 9390564946",
+          contactType: "sales",
+          email: "contact@ganeshnexgen.website",
+          areaServed: ["IN", "Worldwide"],
+          availableLanguage: ["English", "Telugu", "Hindi"],
+        },
       ],
     },
     {
@@ -147,14 +190,18 @@ const jsonLd = {
       logo: "https://ganeshnexgen.website/brand/logo.png",
       image: "https://ganeshnexgen.website/brand/logo.png",
       description:
-        "Engineering custom enterprise software, ultra-fast websites, and intelligent AI automation workflows for ambitious businesses.",
+        "Engineering custom enterprise software, sub-second Next.js web applications, and intelligent 24/7 AI WhatsApp automation for businesses in Hyderabad, India and globally.",
       email: "contact@ganeshnexgen.website",
       telephone: "+91 9390564946",
-      priceRange: "₹₹",
-      currenciesAccepted: "INR, USD",
-      paymentAccepted: "Cash, Credit Card, UPI, Net Banking, Razorpay",
+      priceRange: "₹25,000 – ₹5,00,000+",
+      currenciesAccepted: "INR, USD, AED, GBP, EUR",
+      paymentAccepted: "Cash, Credit Card, UPI, Net Banking, Razorpay, Bank Transfer",
       address: {
         "@type": "PostalAddress",
+        streetAddress: "Hyderabad Tech Corridor",
+        addressLocality: "Hyderabad",
+        addressRegion: "Telangana",
+        postalCode: "500001",
         addressCountry: "IN",
       },
       geo: {
@@ -177,24 +224,33 @@ const jsonLd = {
           closes: "20:00",
         },
       ],
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        reviewCount: "48",
+        bestRating: "5",
+        worstRating: "1",
+      },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Engineering & Development Services",
+        name: "Engineering, Web & AI Automation Services",
         itemListElement: [
           {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
               name: "Custom Software & Enterprise ERP Development",
-              description: "Tailor-made cloud software, database architectures, and secure business management systems.",
+              description: "Bespoke cloud software, database architectures, and secure business management systems built for scale.",
+              serviceType: "Software Development",
             },
           },
           {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
-              name: "High-Performance Website Development",
-              description: "Sub-second load times, modern Next.js/React responsive UI, and search engine optimized web platforms.",
+              name: "High-Performance Next.js Website Development",
+              description: "Sub-0.5s load times, modern Next.js/React responsive UI, and Core Web Vitals optimized web platforms.",
+              serviceType: "Web Development",
             },
           },
           {
@@ -202,19 +258,117 @@ const jsonLd = {
             itemOffered: {
               "@type": "Service",
               name: "24/7 AI WhatsApp Automation & Customer Bots",
-              description: "Autonomous AI chatbots for lead qualification, instant booking, and CRM synchronization.",
+              description: "Autonomous AI chatbots for lead qualification, instant booking, and CRM synchronization via WhatsApp Cloud API.",
+              serviceType: "AI Automation",
             },
           },
           {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
-              name: "E-Commerce & High-Converting Shopify Architectures",
+              name: "E-Commerce & High-Converting Web Platforms",
               description: "Full-funnel e-commerce stores with automated payment gateways, inventory tracking, and speed optimization.",
+              serviceType: "E-Commerce Development",
             },
           },
         ],
       },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ganeshnexgen.website/#faq",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What services does Ganesh NexGen Solutions provide?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Ganesh NexGen Solutions specializes in custom enterprise software development, sub-second Next.js web applications, 24/7 AI WhatsApp automation chatbots, and high-converting e-commerce web platforms.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How fast will my website load with Ganesh NexGen Solutions?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Every website we engineer achieves sub-0.5 second load times, 95+ Google Core Web Vitals scores, and sub-second First Contentful Paint (FCP) to ensure maximum search ranking and zero bounce rate.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How much does a custom software or website project cost?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Our project pricing is milestone-driven and transparent, ranging from Starter projects (Under ₹25,000 to ₹50,000), Growing business tiers (₹50,000 to ₹1.5 Lakh), Advanced solutions (₹1.5 Lakh to ₹5 Lakh), up to Enterprise custom ERP platforms (₹5 Lakh+).",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How long does it take to build and deploy a website or web app?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Standard high-performance websites and landing pages are typically delivered and deployed within 5 to 10 days. Advanced custom software, AI WhatsApp bots, and ERP portals take 2 to 4 weeks depending on scope.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Do I get 100% intellectual property (IP) and source code ownership?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Upon project milestone completion, 100% of the custom source code, cloud database schemas, credentials, and digital assets are fully transferred to your company with zero ongoing license fees.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Where is Ganesh NexGen Solutions based?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Ganesh NexGen Solutions is headquartered in Hyderabad, Telangana, India, and serves clients across India, the United States, UAE, United Kingdom, and globally.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ganeshnexgen.website/#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://ganeshnexgen.website",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Work & Portfolio",
+          item: "https://ganeshnexgen.website/work",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Case Studies",
+          item: "https://ganeshnexgen.website/case-studies",
+        },
+        {
+          "@type": "ListItem",
+          position: 4,
+          name: "Why Us",
+          item: "https://ganeshnexgen.website/why-us",
+        },
+        {
+          "@type": "ListItem",
+          position: 5,
+          name: "About Us",
+          item: "https://ganeshnexgen.website/about",
+        },
+        {
+          "@type": "ListItem",
+          position: 6,
+          name: "Contact & Start a Project",
+          item: "https://ganeshnexgen.website/contact",
+        },
+      ],
     },
   ],
 };

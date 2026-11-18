@@ -125,6 +125,9 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6">
         {/* Animated Headline with 3D Flip Transitions */}
         <h1 className="animate-hero-in whitespace-nowrap font-display text-[clamp(1.4rem,7.4vw,6.2rem)] font-black uppercase leading-[1.02] tracking-tight">
+          <span className="sr-only">
+            Ganesh NexGen Solutions — Custom Software Development, High-Speed Next.js Websites and AI Automation Studio
+          </span>
           <AnimatedLine text={currentPersona.who} />
           <AnimatedLine text={currentPersona.what} className="text-outline" delay={0.06} />
           <span className="block text-[#2D8CF0]">and more.</span>
