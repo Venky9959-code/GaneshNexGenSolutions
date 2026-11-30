@@ -51,7 +51,7 @@ const workJsonLd = {
         "@type": "ListItem",
         position: 1,
         name: "Magical Noodles",
-        url: "https://magicalnoodles.vercel.app",
+        url: "https://magicalnoodles.store",
         description: "Modern fast-casual dining experience with interactive digital menu, sub-second speed, and fast mobile ordering.",
       },
       {
