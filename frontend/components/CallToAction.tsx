@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { SparkIcon } from "./Icons";
 
 interface CallToActionProps {
@@ -13,12 +14,11 @@ export default function CallToAction({ onOpenProjectModal }: CallToActionProps) 
     <section id="contact" className="scroll-mt-20 border-t-2 border-ink bg-[#0B172A] text-white">
       <div className="mx-auto max-w-7xl px-4 py-24 text-center sm:px-6 sm:py-32">
         <div className="mx-auto mb-6 grid size-16 place-items-center rounded-2xl border-2 border-white/20 bg-white p-2.5 shadow-[4px_4px_0_0_#2D8CF0]">
-          <img
+          <Image
             src="/brand/logo.png"
             alt="Ganesh NexGen Co Logo"
             width={44}
             height={44}
-            loading="lazy"
             className="size-11 object-contain"
           />
         </div>

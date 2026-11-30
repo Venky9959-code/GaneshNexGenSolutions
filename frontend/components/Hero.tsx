@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface AnimatedLineProps {
@@ -17,16 +18,22 @@ function AnimatedLine({
   delay = 0,
   boxClassName = "h-[1.02em]",
 }: AnimatedLineProps) {
+  const isFirst = useRef(true);
+
+  useEffect(() => {
+    isFirst.current = false;
+  }, []);
+
   return (
     <span className={`relative block overflow-hidden ${boxClassName}`}>
       <AnimatePresence mode="popLayout" initial={false}>
         <motion.span
           key={text}
           className={`block ${className}`}
-          initial={{ y: "115%", rotate: 3, opacity: 0 }}
+          initial={isFirst.current ? false : { y: "115%", rotate: 3, opacity: 0 }}
           animate={{ y: "0%", rotate: 0, opacity: 1 }}
           exit={{ y: "-115%", rotate: -3, opacity: 0 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay }}
+          transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay }}
         >
           {text}
         </motion.span>
@@ -74,10 +81,18 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = setInterval(() => {
+    let timer: NodeJS.Timeout;
+    const initialTimeout = setTimeout(() => {
       setIndex((prev) => (prev + 1) % PERSONAS.length);
-    }, 2700);
-    return () => clearInterval(timer);
+      timer = setInterval(() => {
+        setIndex((prev) => (prev + 1) % PERSONAS.length);
+      }, 3500);
+    }, 4500);
+
+    return () => {
+      clearTimeout(initialTimeout);
+      if (timer) clearInterval(timer);
+    };
   }, []);
 
   const currentPersona = PERSONAS[index];
@@ -135,12 +150,7 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
 
         {/* Subtitle & Actions */}
         <div className="mt-4 flex flex-col gap-8 sm:mt-8 sm:flex-row sm:items-end sm:justify-between">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.35, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="max-w-xl"
-          >
+          <div className="max-w-xl">
             <p className="text-sm font-medium leading-relaxed sm:text-lg text-[#4A5970]">
               Logos, websites, custom software and AI automation — made for real businesses, not for design awards.
             </p>
@@ -165,7 +175,7 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
                 SEE OUR WORK
               </Link>
             </div>
-          </motion.div>
+          </div>
 
           {/* Rotating Circular Badge on the Right */}
           <motion.div
@@ -189,11 +199,12 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
                 </text>
               </svg>
               <span className="grid size-12 place-items-center rounded-full bg-white border-2 border-ink shadow-[2px_2px_0_0_#2D8CF0] p-1.5">
-                <img
+                <Image
                   src="/brand/logo.png"
                   alt="Ganesh NexGen emblem"
                   width={24}
                   height={24}
+                  priority
                   className="size-6 object-contain"
                 />
               </span>

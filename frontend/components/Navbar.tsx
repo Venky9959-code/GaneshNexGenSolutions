@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface NavbarProps {
@@ -31,11 +32,12 @@ export default function Navbar({ onOpenProjectModal, dark = false }: NavbarProps
             className={`grid size-9 place-items-center rounded-lg ${dark ? "bg-cream" : "bg-ink"
               }`}
           >
-            <img
+            <Image
               src="/brand/logo.png"
               alt="Ganesh NexGen Co Logo"
               width={24}
               height={24}
+              priority
               className="size-6 object-contain"
             />
           </span>

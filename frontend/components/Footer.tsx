@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { SparkIcon } from "./Icons";
 
 export default function Footer() {
@@ -11,7 +12,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="flex items-center gap-2.5 group">
               <div className="size-9 rounded-xl border-2 border-white/20 bg-white p-1 grid place-items-center shadow-[2px_2px_0_0_#2D8CF0] transition-transform group-hover:scale-105">
-                <img
+                <Image
                   src="/brand/logo.png"
                   alt="Ganesh NexGen Co Logo"
                   width={28}

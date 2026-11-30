@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useRef, useState, useEffect, useCallback } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface ReviewItem {
@@ -343,7 +344,7 @@ export default function ReviewsDM({ onOpenProjectModal }: ReviewsDMProps) {
               onClick={() => onOpenProjectModal?.()}
               className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-[#1665C1] px-8 py-4 font-display text-base font-black tracking-tight text-white shadow-[7px_7px_0_0_#141414] transition-transform hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#141414] sm:px-12 sm:py-5 sm:text-2xl cursor-pointer"
             >
-              <img
+              <Image
                 src="/brand/logo.png"
                 alt="Ganesh NexGen Co"
                 width={28}
