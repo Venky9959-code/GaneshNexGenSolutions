@@ -7,7 +7,7 @@ const cspHeader = `
   img-src 'self' blob: data: https:;
   font-src 'self' https://fonts.gstatic.com data:;
   media-src 'self' blob: data:;
-  connect-src 'self' https://api.emailjs.com https://*.firebaseio.com https://*.googleapis.com https://api.resend.com https://www.google-analytics.com https://*.google-analytics.com https://region1.google-analytics.com;
+  connect-src 'self' https://api.emailjs.com https://*.firebaseio.com https://*.googleapis.com https://api.resend.com https://www.google-analytics.com https://*.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://stats.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com;
   object-src 'none';
   base-uri 'self';
   form-action 'self' https://wa.me mailto:;
@@ -60,6 +60,10 @@ const nextConfig: NextConfig = {
           {
             key: "X-XSS-Protection",
             value: "1; mode=block",
+          },
+          {
+            key: "Cross-Origin-Opener-Policy",
+            value: "same-origin-allow-popups",
           },
         ],
       },

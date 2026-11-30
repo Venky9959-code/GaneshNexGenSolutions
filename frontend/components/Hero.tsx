@@ -53,7 +53,7 @@ const STICKERS = [
   {
     label: "WEBSITES",
     pos: "right-[3%] top-[15%] md:top-[20%]",
-    look: "bg-[#2D8CF0] text-white",
+    look: "bg-[#1665C1] text-white",
     rotate: 7,
   },
   {
@@ -130,7 +130,7 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
           </span>
           <AnimatedLine text={currentPersona.who} />
           <AnimatedLine text={currentPersona.what} className="text-outline" delay={0.06} />
-          <span className="block text-[#2D8CF0]">and more.</span>
+          <span className="block text-[#1665C1]">and more.</span>
         </h1>
 
         {/* Subtitle & Actions */}
@@ -159,7 +159,7 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
                 START A PROJECT
               </Link>
               <Link
-                href="/#work"
+                href="/work"
                 className="rounded-full border-2 border-ink bg-white px-5 py-3 font-display text-xs font-bold transition-colors hover:bg-[#A1D5F5] sm:px-7 sm:py-3.5 sm:text-base text-ink shadow-[3px_3px_0_0_#0B172A]"
               >
                 SEE OUR WORK
@@ -206,7 +206,7 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 0.6 }}
           transition={{ delay: 0.8, duration: 0.6 }}
-          className="mt-5 font-display text-[0.55rem] font-bold tracking-[0.2em] text-[#0B172A]/60 sm:mt-10 sm:text-xs"
+          className="mt-5 font-display text-[0.55rem] font-bold tracking-[0.2em] text-[#0B172A]/80 sm:mt-10 sm:text-xs"
         >
           PSST — THE STICKERS ARE DRAGGABLE
         </motion.p>

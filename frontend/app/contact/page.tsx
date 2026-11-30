@@ -361,7 +361,7 @@ export default function ContactPage() {
               <h2 className="mt-2 font-display text-2xl sm:text-3xl font-black uppercase leading-[1.05] tracking-tight text-ink">
                 {currentConfig.title}
               </h2>
-              <p className="mt-1.5 text-sm font-medium text-ink/55">
+              <p className="mt-1.5 text-sm font-medium text-ink/75">
                 {currentConfig.hint}
               </p>
 
@@ -507,12 +507,12 @@ export default function ContactPage() {
                       className={`${inputClass} resize-y`}
                     />
                     <div className="mt-1.5 flex items-center justify-between text-[0.7rem] font-semibold">
-                      <span className="text-ink/40">Keep it brief and clear</span>
+                      <span className="text-ink/75">Keep it brief and clear</span>
                       <span
                         className={
                           wordCount >= 120
                             ? "text-red-600 font-bold"
-                            : "text-ink/40"
+                            : "text-ink/75"
                         }
                       >
                         {wordCount} / 120 words
@@ -651,7 +651,7 @@ export default function ContactPage() {
                     <div>
                       <p className="font-display text-xs font-black uppercase tracking-[0.12em] text-ink">
                         What would you like fixed?{" "}
-                        <span className="font-body text-[0.7rem] font-medium normal-case tracking-normal text-ink/45">
+                        <span className="font-body text-[0.7rem] font-medium normal-case tracking-normal text-ink/75">
                           (pick all that apply)
                         </span>
                       </p>

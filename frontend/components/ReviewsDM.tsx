@@ -248,14 +248,14 @@ export default function ReviewsDM({ onOpenProjectModal }: ReviewsDMProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="font-display text-sm font-bold tracking-[0.2em] text-orange">
+            <p className="font-display text-sm font-bold tracking-[0.2em] text-[#1665C1]">
               SCREENSHOTS DON’T LIE
             </p>
             <h2 className="mt-3 font-display text-4xl font-black uppercase tracking-tight sm:text-6xl text-ink">
               Straight from the DMs.
             </h2>
           </div>
-          <p className="max-w-xs text-sm font-medium text-ink/60">
+          <p className="max-w-xs text-sm font-medium text-ink/75">
             Real clients, real messages — exactly as they landed. Swipe to read them all.
           </p>
         </div>
@@ -299,7 +299,7 @@ export default function ReviewsDM({ onOpenProjectModal }: ReviewsDMProps) {
                       <span className="font-display text-[0.62rem] font-black uppercase tracking-wider text-ink/80">
                         VERIFIED CLIENT MESSAGE
                       </span>
-                      <span className="ml-auto text-[0.6rem] font-bold text-ink/50">
+                      <span className="ml-auto text-[0.6rem] font-bold text-ink/75">
                         {rev.date}
                       </span>
                     </div>
@@ -310,9 +310,9 @@ export default function ReviewsDM({ onOpenProjectModal }: ReviewsDMProps) {
                     </p>
 
                     {/* WhatsApp Checkmarks */}
-                    <div className="mt-4 flex items-center justify-end gap-1 text-[0.7rem] font-black text-orange">
+                    <div className="mt-4 flex items-center justify-end gap-1 text-[0.7rem] font-black text-[#1665C1]">
                       <span>✓✓</span>
-                      <span className="text-[0.6rem] text-ink/50 font-normal">Delivered</span>
+                      <span className="text-[0.6rem] text-ink/75 font-normal">Delivered</span>
                     </div>
                   </div>
 
@@ -321,7 +321,7 @@ export default function ReviewsDM({ onOpenProjectModal }: ReviewsDMProps) {
                     <p className="truncate font-display text-xs font-black tracking-tight text-ink">
                       {rev.name}
                     </p>
-                    <span className="shrink-0 font-display text-[0.55rem] font-bold tracking-[0.12em] text-orange">
+                    <span className="shrink-0 font-display text-[0.55rem] font-bold tracking-[0.12em] text-[#1665C1]">
                       {rev.project}
                     </span>
                   </div>
@@ -335,13 +335,13 @@ export default function ReviewsDM({ onOpenProjectModal }: ReviewsDMProps) {
       {/* Row Call-to-action Banner (Identical to aijugaad.co) */}
       <div className="mx-auto mt-14 max-w-7xl px-4 sm:mt-16 sm:px-6">
         <div className="text-center">
-          <p className="font-display text-xs font-black tracking-[0.22em] text-ink/45">
+          <p className="font-display text-xs font-black tracking-[0.22em] text-ink/75">
             YOUR BRAND COULD BE ON THIS ROW
           </p>
           <div className="relative mt-5 inline-block">
             <button
               onClick={() => onOpenProjectModal?.()}
-              className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-orange px-8 py-4 font-display text-base font-black tracking-tight text-cream shadow-[7px_7px_0_0_#141414] transition-transform hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#141414] sm:px-12 sm:py-5 sm:text-2xl cursor-pointer"
+              className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-[#1665C1] px-8 py-4 font-display text-base font-black tracking-tight text-white shadow-[7px_7px_0_0_#141414] transition-transform hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#141414] sm:px-12 sm:py-5 sm:text-2xl cursor-pointer"
             >
               <img
                 src="/brand/logo.png"
@@ -357,7 +357,7 @@ export default function ReviewsDM({ onOpenProjectModal }: ReviewsDMProps) {
               WE REPLY IN 24 HRS
             </span>
           </div>
-          <p className="mt-4 text-sm font-medium text-ink/55">
+          <p className="mt-4 text-sm font-medium text-ink/75">
             Four quick steps — no calls, no forms that never end.
           </p>
         </div>

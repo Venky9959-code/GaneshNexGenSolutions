@@ -409,7 +409,7 @@ export default function StartProjectModal({
             <h2 className="mt-2 pr-10 font-display text-2xl font-black uppercase leading-[1.05] tracking-tight sm:text-3xl text-ink">
               {currentConfig.title}
             </h2>
-            <p className="mt-1.5 text-sm font-medium text-ink/55">
+            <p className="mt-1.5 text-sm font-medium text-ink/75">
               {currentConfig.hint}
             </p>
 
@@ -556,10 +556,10 @@ export default function StartProjectModal({
                     className={`${inputClass} resize-y`}
                   />
                   <div className="mt-1.5 flex items-center justify-between text-[0.7rem] font-semibold">
-                    <span className="text-ink/40">Keep it brief and clear</span>
+                    <span className="text-ink/75">Keep it brief and clear</span>
                     <span
                       className={
-                        wordCount >= 120 ? "text-red-600 font-bold" : "text-ink/40"
+                        wordCount >= 120 ? "text-red-600 font-bold" : "text-ink/75"
                       }
                     >
                       {wordCount} / 120 words
@@ -696,7 +696,7 @@ export default function StartProjectModal({
                   <div>
                     <p className="font-display text-xs font-black uppercase tracking-[0.12em] text-ink">
                       What would you like fixed?{" "}
-                      <span className="font-body text-[0.7rem] font-medium normal-case tracking-normal text-ink/45">
+                      <span className="font-body text-[0.7rem] font-medium normal-case tracking-normal text-ink/75">
                         (pick all that apply)
                       </span>
                     </p>

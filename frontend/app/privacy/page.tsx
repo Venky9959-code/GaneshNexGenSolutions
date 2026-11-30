@@ -61,7 +61,7 @@ export default function PrivacyPage() {
               </h2>
               <p className="mt-2 text-sm sm:text-base">
                 Welcome to <strong>Ganesh NexGen Solutions</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;), accessible via{" "}
-                <Link href="https://ganeshnexgen.website" className="text-[#2D8CF0] underline font-bold">
+                <Link href="https://ganeshnexgen.website" className="text-[#1665C1] underline font-bold">
                   https://ganeshnexgen.website
                 </Link>
                 . We provide custom software architecture, web application engineering, enterprise ERP systems, and AI automation workflows. Your privacy is paramount, and this document details our transparent data handling principles.
@@ -118,8 +118,8 @@ export default function PrivacyPage() {
               </p>
               <div className="mt-4 rounded-2xl border-2 border-ink bg-[#F8FAFC] p-5">
                 <p className="font-bold text-ink">Ganesh NexGen Solutions</p>
-                <p className="text-sm mt-1">Official Email: <a href="mailto:contact@ganeshnexgen.website" className="text-[#2D8CF0] font-bold">contact@ganeshnexgen.website</a></p>
-                <p className="text-sm mt-1">Domain: <a href="https://ganeshnexgen.website" className="text-[#2D8CF0] font-bold">https://ganeshnexgen.website</a></p>
+                <p className="text-sm mt-1">Official Email: <a href="mailto:contact@ganeshnexgen.website" className="text-[#1665C1] font-bold">contact@ganeshnexgen.website</a></p>
+                <p className="text-sm mt-1">Domain: <a href="https://ganeshnexgen.website" className="text-[#1665C1] font-bold">https://ganeshnexgen.website</a></p>
               </div>
             </section>
           </div>

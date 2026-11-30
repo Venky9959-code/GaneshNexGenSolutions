@@ -66,12 +66,12 @@ export default function AboutPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           >
-            <p className="font-display text-sm font-bold tracking-[0.2em] text-[#2D8CF0]">
+            <p className="font-display text-sm font-bold tracking-[0.2em] text-[#1665C1]">
               ABOUT US
             </p>
             <h1 className="mt-3 font-display text-[clamp(2.4rem,8vw,6.5rem)] font-black uppercase leading-[0.95] tracking-tight text-ink">
               Small team.
-              <span className="block text-[#2D8CF0]">Big execution.</span>
+              <span className="block text-[#1665C1]">Big execution.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-base font-medium leading-relaxed sm:text-lg text-[#4A5970]">
               Ganesh NexGen Co is an agile software and AI studio. Bold websites, rock-solid enterprise software, and AI that handles the boring, repetitive work. No layers, no middlemen, no agency theatre — you speak directly to the engineers who write the code.
@@ -86,7 +86,7 @@ export default function AboutPage() {
                 <img src="/brand/logo.png" alt="GN" className="size-3.5 object-contain" />
                 WORKING GLOBALLY
               </span>
-              <span className="inline-flex items-center gap-2 rounded-full border-2 border-ink px-4 py-2 font-display text-xs font-black tracking-wide bg-[#2D8CF0] text-white shadow-[2px_2px_0_0_#0B172A]">
+              <span className="inline-flex items-center gap-2 rounded-full border-2 border-ink px-4 py-2 font-display text-xs font-black tracking-wide bg-[#1665C1] text-white shadow-[2px_2px_0_0_#0B172A]">
                 <img src="/brand/logo.png" alt="GN" className="size-3.5 object-contain" />
                 CHAI + CODE POWERED
               </span>
@@ -111,13 +111,13 @@ export default function AboutPage() {
           viewport={{ once: true }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="font-display text-sm font-bold tracking-[0.2em] text-[#2D8CF0]">
+          <p className="font-display text-sm font-bold tracking-[0.2em] text-[#1665C1]">
             THE HUMANS BEHIND THE CODE
           </p>
           <h2 className="mt-2 font-display text-3xl font-black uppercase tracking-tight text-ink sm:text-5xl">
             Founders
           </h2>
-          <p className="mt-3 max-w-md text-sm font-medium text-ink/60 sm:text-base">
+          <p className="mt-3 max-w-md text-sm font-medium text-ink/75 sm:text-base">
             Two builders. Zero fluff. Infinite dedication.
           </p>
         </motion.div>
@@ -213,7 +213,7 @@ export default function AboutPage() {
                     </a>
                   </div>
 
-                  <p className="mt-4 font-display text-[0.65rem] font-bold tracking-[0.2em] text-[#2D8CF0]">
+                  <p className="mt-4 font-display text-[0.65rem] font-bold tracking-[0.2em] text-[#1665C1]">
                     100% VERIFIED FACTS
                   </p>
                   <ul className="mt-2 flex flex-col gap-2 border-t-2 border-ink/10 pt-3">

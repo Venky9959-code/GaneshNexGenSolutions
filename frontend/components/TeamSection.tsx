@@ -59,7 +59,7 @@ export default function TeamSection() {
         {/* Header */}
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="font-display text-sm font-bold tracking-[0.2em] text-orange">
+            <p className="font-display text-sm font-bold tracking-[0.2em] text-[#1665C1]">
               PARTNERS IN CRIME
             </p>
             <h2 className="mt-2 font-display text-3xl font-black uppercase tracking-tight sm:text-5xl">
@@ -68,9 +68,10 @@ export default function TeamSection() {
           </div>
           <Link
             href="/about"
+            aria-label="Read more about Ganesh NexGen Solutions founders and story"
             className="group hidden items-center gap-2 rounded-full border-2 border-ink bg-cream px-5 py-2.5 font-display text-xs font-bold transition-colors hover:bg-yellow sm:inline-flex"
           >
-            READ MORE
+            READ MORE ABOUT US
             <svg
               viewBox="0 0 24 24"
               className="size-3.5 transition-transform group-hover:translate-x-0.5"
@@ -149,6 +150,7 @@ export default function TeamSection() {
         {/* Full-width button on mobile (sm:hidden) */}
         <Link
           href="/about"
+          aria-label="Read more about Ganesh NexGen Solutions founders and story"
           className="group mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-ink bg-cream px-5 py-3 font-display text-xs font-bold transition-colors hover:bg-yellow sm:hidden"
         >
           READ MORE ABOUT US

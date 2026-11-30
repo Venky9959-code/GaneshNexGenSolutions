@@ -100,13 +100,13 @@ export default function CaseStudiesPage() {
                   </div>
 
                   <div className="flex flex-1 flex-col p-5 sm:p-6">
-                    <p className="font-display text-[0.65rem] font-black tracking-[0.18em] text-orange uppercase">
+                    <p className="font-display text-[0.65rem] font-black tracking-[0.18em] text-[#1665C1] uppercase">
                       {study.client}
                     </p>
                     <h2 className="mt-1.5 font-display text-lg font-black leading-snug tracking-tight sm:text-xl">
                       {study.title}
                     </h2>
-                    <p className="mt-2 line-clamp-3 text-sm font-medium leading-relaxed text-ink/60">
+                    <p className="mt-2 line-clamp-3 text-sm font-medium leading-relaxed text-ink/75">
                       {study.summary}
                     </p>
                     <span className="mt-auto pt-5 font-display text-xs font-black tracking-wide text-ink transition-colors group-hover:text-orange">
@@ -260,14 +260,14 @@ export default function CaseStudiesPage() {
       {/* Bottom CTA Section ("WANT NUMBERS LIKE THESE?") matching aijugaad.co */}
       <section className="border-t-2 border-ink px-4 py-16 sm:px-6 sm:py-24">
         <div className="text-center">
-          <p className="font-display text-xs font-black tracking-[0.22em] text-ink/45">
+          <p className="font-display text-xs font-black tracking-[0.22em] text-ink/75">
             WANT NUMBERS LIKE THESE?
           </p>
           <div className="relative mt-5 inline-block">
             <button
               type="button"
               onClick={() => setIsModalOpen(true)}
-              className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-orange px-8 py-4 font-display text-base font-black tracking-tight text-cream shadow-[7px_7px_0_0_#141414] transition-transform hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#141414] sm:px-12 sm:py-5 sm:text-2xl cursor-pointer"
+              className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-[#1665C1] px-8 py-4 font-display text-base font-black tracking-tight text-white shadow-[7px_7px_0_0_#141414] transition-transform hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#141414] sm:px-12 sm:py-5 sm:text-2xl cursor-pointer"
             >
               <img
                 src="/brand/logo.png"
@@ -280,7 +280,7 @@ export default function CaseStudiesPage() {
               WE REPLY IN 24 HRS
             </span>
           </div>
-          <p className="mt-4 text-sm font-medium text-ink/55">
+          <p className="mt-4 text-sm font-medium text-ink/75">
             Four quick steps — no calls, no forms that never end.
           </p>
           <div className="mt-5">

@@ -13,7 +13,7 @@ const config: Config = {
         cream: "#F0F4F8", // Soft crisp ice light background from palette
         paper: "#FFFFFF", // High-contrast clean card background
         ink: "#0B172A", // Deep midnight navy ink for borders, dark cards & text
-        orange: "#2D8CF0", // Vibrant electric blue from palette (primary accent)
+        orange: "#1665C1", // Vibrant high-contrast electric royal blue (WCAG AA compliant)
         yellow: "#A1D5F5", // Ice sky blue from palette (secondary vibrant accent)
         royal: "#1A4A8E", // Deep royal blue from palette
         slateDark: "#4A5970", // Slate steel from palette

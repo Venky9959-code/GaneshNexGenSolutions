@@ -267,7 +267,7 @@ export default function ServicesScratchCard() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
         <div>
-          <p className="font-display text-sm font-bold tracking-[0.2em] text-orange">
+          <p className="font-display text-sm font-bold tracking-[0.2em] text-[#1665C1]">
             THREE THINGS. DONE RIGHT.
           </p>
           <h2 className="mt-2 font-display text-3xl font-black uppercase tracking-tight text-ink sm:text-5xl">
@@ -308,7 +308,7 @@ export default function ServicesScratchCard() {
           {/* Card 01: LOGO & BRANDING */}
           <div className="w-[76%] shrink-0 snap-center md:w-auto md:shrink">
             <div className="flex h-full flex-col rounded-2xl border-2 border-ink p-5 shadow-[5px_5px_0_0_#0B172A] sm:p-6 bg-yellow text-ink transition-transform hover:-translate-y-1">
-              <span className="font-display text-3xl font-black text-orange">01</span>
+              <span className="font-display text-3xl font-black text-[#1665C1]">01</span>
               <h3 className="mt-3 font-display text-lg font-black tracking-tight sm:text-xl">
                 LOGO &amp; BRANDING
               </h3>
@@ -335,7 +335,7 @@ export default function ServicesScratchCard() {
           {/* Card 02: WEBSITES */}
           <div className="w-[76%] shrink-0 snap-center md:w-auto md:shrink">
             <div className="flex h-full flex-col rounded-2xl border-2 border-ink p-5 shadow-[5px_5px_0_0_#0B172A] sm:p-6 bg-paper text-ink transition-transform hover:-translate-y-1">
-              <span className="font-display text-3xl font-black text-orange">02</span>
+              <span className="font-display text-3xl font-black text-[#1665C1]">02</span>
               <h3 className="mt-3 font-display text-lg font-black tracking-tight sm:text-xl">
                 WEBSITES
               </h3>

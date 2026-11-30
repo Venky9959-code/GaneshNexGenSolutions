@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
 export interface ProjectItem {
@@ -33,7 +34,7 @@ export const PROJECTS: ProjectItem[] = [
     metrics: "Live Web App ↗",
     url: "https://magicalnoodles.vercel.app",
     displayUrl: "magicalnoodles.vercel.app",
-    image: "/projects/magicalnoodles.png",
+    image: "/projects/magicalnoodles.webp",
     video: "/work_videos/magicalnoodles.mp4",
   },
   {
@@ -75,14 +76,14 @@ export default function SelectedWork({ onOpenProjectModal }: SelectedWorkProps) 
         {/* Section Header (Exact aijugaad.co structure) */}
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="font-display text-sm font-bold tracking-[0.2em] text-orange">
+            <p className="font-display text-sm font-bold tracking-[0.2em] text-[#1665C1]">
               SELECTED WORK
             </p>
             <h2 className="mt-3 font-display text-4xl font-black uppercase tracking-tight text-ink sm:text-6xl">
               Built by us. Loved by clients.
             </h2>
           </div>
-          <p className="max-w-xs text-sm font-medium text-ink/60">
+          <p className="max-w-xs text-sm font-medium text-ink/75">
             A few of the brands we design, build and automate for.
           </p>
         </div>
@@ -105,9 +106,11 @@ export default function SelectedWork({ onOpenProjectModal }: SelectedWorkProps) 
 
                   {/* Screenshot Image */}
                   {proj.image && (
-                    <img
+                    <Image
                       src={proj.image}
                       alt={`${proj.name} website`}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
                       loading="lazy"
                       className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />

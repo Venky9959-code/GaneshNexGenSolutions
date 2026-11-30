@@ -7,7 +7,7 @@
     --color-cream: #F0F4F8; /* Light blue-gray background */
     --color-paper: #FFFFFF;
     --color-ink: #0B172A; /* Deep midnight blue-black */
-    --color-orange: #2D8CF0; /* Vibrant Electric Blue */
+    --color-orange: #1665C1; /* Vibrant high-contrast electric royal blue (WCAG AA compliant) */
     --color-yellow: #A1D5F5; /* Soft Sky Ice Blue */
     --color-royal: #1A4A8E; /* Royal Blue */
     --color-slateDark: #4A5970; /* Slate Steel */
@@ -90,16 +90,30 @@
 
 @keyframes breatheGlow {
   0%, 100% {
-    box-shadow: 0 0 10px 1px rgba(45, 140, 240, 0.25);
+    opacity: 0.35;
+    transform: scale(1);
   }
   50% {
-    box-shadow: 0 0 20px 4px rgba(45, 140, 240, 0.55);
+    opacity: 0.85;
+    transform: scale(1.03);
   }
 }
 
 .glow-ring {
-  animation: breatheGlow 2.8s ease-in-out infinite;
   position: relative;
+  isolation: isolate;
+}
+
+.glow-ring::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 9999px;
+  box-shadow: 0 0 16px 3px rgba(45, 140, 240, 0.6);
+  pointer-events: none;
+  z-index: -1;
+  animation: breatheGlow 2.8s ease-in-out infinite;
+  will-change: opacity, transform;
 }
 
 .glow-ring::before {

@@ -22,7 +22,7 @@ export default function HowItWorks() {
   return (
     <section id="process" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-20 sm:px-6 sm:py-28">
       <div>
-        <p className="font-display text-sm font-bold tracking-[0.2em] text-[#2D8CF0]">
+        <p className="font-display text-sm font-bold tracking-[0.2em] text-[#1665C1]">
           HOW IT WORKS
         </p>
         <h2 className="mt-3 font-display text-3xl sm:text-6xl font-black uppercase tracking-tight text-ink">
@@ -36,7 +36,7 @@ export default function HowItWorks() {
             key={step.num}
             className="flex h-full gap-5 rounded-3xl border-2 border-ink bg-white p-7 shadow-[5px_5px_0_0_#0B172A] transition-transform hover:-translate-y-1"
           >
-            <span className="grid size-12 shrink-0 place-items-center rounded-full bg-[#2D8CF0] font-display text-xl font-black text-white shadow-[3px_3px_0_0_#0B172A]">
+            <span className="grid size-12 shrink-0 place-items-center rounded-full bg-[#1665C1] font-display text-xl font-black text-white shadow-[3px_3px_0_0_#0B172A]">
               {step.num}
             </span>
             <div>

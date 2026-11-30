@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useRef, useEffect, useLayoutEffect } from "react";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import StartProjectModal from "@/components/StartProjectModal";
@@ -171,9 +172,11 @@ function WorkCardItem({ proj, idx, onCookingClick }: WorkCardItemProps) {
                 className="absolute inset-0 h-full w-full object-cover object-top"
               />
             ) : proj.image ? (
-              <img
+              <Image
                 src={proj.image}
                 alt={proj.name}
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
               />
@@ -364,14 +367,14 @@ export default function WorkPage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <div className="rounded-3xl border-2 border-cream/20 bg-cream px-6 py-10 text-ink sm:px-10 sm:py-14">
             <div className="text-center">
-              <p className="font-display text-xs font-black tracking-[0.22em] text-ink/45">
+              <p className="font-display text-xs font-black tracking-[0.22em] text-ink/75">
                 SAW SOMETHING YOU LIKED?
               </p>
               <div className="relative mt-5 inline-block">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(true)}
-                  className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-orange px-8 py-4 font-display text-base font-black tracking-tight text-cream shadow-[7px_7px_0_0_#141414] transition-transform hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#141414] sm:px-12 sm:py-5 sm:text-2xl cursor-pointer"
+                  className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-[#1665C1] px-8 py-4 font-display text-base font-black tracking-tight text-white shadow-[7px_7px_0_0_#141414] transition-transform hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#141414] sm:px-12 sm:py-5 sm:text-2xl cursor-pointer"
                 >
                   <img
                     src="/brand/logo.png"
@@ -384,7 +387,7 @@ export default function WorkPage() {
                   WE REPLY IN 24 HRS
                 </span>
               </div>
-              <p className="mt-4 text-sm font-medium text-ink/55">
+              <p className="mt-4 text-sm font-medium text-ink/75">
                 Four quick steps — no calls, no forms that never end.
               </p>
             </div>
@@ -407,7 +410,7 @@ export default function WorkPage() {
               <h3 className="mt-3 font-display text-2xl font-black uppercase text-ink">
                 {cookingModal.name}
               </h3>
-              <p className="mt-1 font-display text-xs font-bold text-orange tracking-wider">
+              <p className="mt-1 font-display text-xs font-bold text-[#1665C1] tracking-wider">
                 {cookingModal.tag}
               </p>
               <p className="mt-4 text-sm font-semibold text-slateDark leading-relaxed">

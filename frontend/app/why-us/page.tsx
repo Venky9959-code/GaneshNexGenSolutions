@@ -60,7 +60,7 @@ export default function WhyUsPage() {
         <article className="mx-auto max-w-3xl rounded-3xl border-2 border-ink bg-white px-6 py-10 shadow-[8px_8px_0_0_#0B172A] sm:px-14 sm:py-14">
           <header>
             <h1 className="font-display text-[clamp(1.7rem,4.5vw,2.8rem)] font-black uppercase leading-[1.05] tracking-tight text-ink">
-              3 things to <span className="text-[#2D8CF0]">increase your sales</span>
+              3 things to <span className="text-[#1665C1]">increase your sales</span>
             </h1>
             <div className="mt-4 h-1 w-14 rounded-full bg-[#2D8CF0]" />
           </header>
@@ -107,7 +107,7 @@ export default function WhyUsPage() {
           <div className="relative mt-5 inline-block">
             <button
               onClick={() => setIsModalOpen(true)}
-              className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-[#2D8CF0] px-8 py-4 font-display text-base sm:text-2xl font-black tracking-tight text-white shadow-[7px_7px_0_0_#0B172A] transition-all hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#0B172A] active:translate-y-0 cursor-pointer"
+              className="group relative inline-flex items-center gap-3 rounded-full border-2 border-ink bg-[#1665C1] px-8 py-4 font-display text-base sm:text-2xl font-black tracking-tight text-white shadow-[7px_7px_0_0_#0B172A] transition-all hover:-translate-y-1 hover:shadow-[9px_9px_0_0_#0B172A] active:translate-y-0 cursor-pointer"
             >
               <img
                 src="/brand/logo.png"

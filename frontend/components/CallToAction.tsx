@@ -24,9 +24,9 @@ export default function CallToAction({ onOpenProjectModal }: CallToActionProps) 
         </div>
         <h2 className="mt-6 font-display text-[clamp(2.4rem,7.5vw,6.5rem)] font-black uppercase leading-[0.95] tracking-tight text-white">
           Got an idea?
-          <span className="block text-[#2D8CF0]">Let’s build it.</span>
+          <span className="block text-[#38BDF8]">Let’s build it.</span>
         </h2>
-        <p className="mx-auto mt-6 max-w-md text-base sm:text-xl font-medium text-white/70">
+        <p className="mx-auto mt-6 max-w-md text-base sm:text-xl font-medium text-white/85">
           One message is all it takes. Tell us about your software or website needs and we take it from there.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-4">
@@ -38,12 +38,12 @@ export default function CallToAction({ onOpenProjectModal }: CallToActionProps) 
                 onOpenProjectModal();
               }
             }}
-            className="rounded-full bg-[#2D8CF0] px-8 py-4 font-display text-sm sm:text-base font-black text-white shadow-[5px_5px_0_0_#A1D5F5] transition-transform hover:-translate-y-1 active:translate-y-0 cursor-pointer"
+            className="rounded-full bg-[#1665C1] px-8 py-4 font-display text-sm sm:text-base font-black text-white shadow-[5px_5px_0_0_#A1D5F5] transition-transform hover:-translate-y-1 active:translate-y-0 cursor-pointer"
           >
             START A PROJECT
           </Link>
           <Link
-            href="/#work"
+            href="/work"
             className="rounded-full border-2 border-white px-8 py-4 font-display text-sm sm:text-base font-bold text-white transition-colors hover:bg-white hover:text-[#0B172A] shadow-[4px_4px_0_0_rgba(255,255,255,0.2)]"
           >
             SEE OUR WORK

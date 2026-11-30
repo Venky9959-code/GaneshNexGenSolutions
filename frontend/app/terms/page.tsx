@@ -43,7 +43,7 @@ export default function TermsPage() {
       <div className="px-4 pb-20 pt-28 sm:px-6 sm:pb-28 sm:pt-36">
         <article className="mx-auto max-w-4xl rounded-3xl border-2 border-ink bg-white px-6 py-10 shadow-[8px_8px_0_0_#0B172A] sm:px-14 sm:py-14">
           <div className="border-b-2 border-ink pb-6">
-            <span className="inline-block rounded-full border-2 border-ink bg-[#2D8CF0] px-4 py-1 font-mono text-xs font-bold text-white">
+            <span className="inline-block rounded-full border-2 border-ink bg-[#1665C1] px-4 py-1 font-mono text-xs font-bold text-white">
               LEGAL TERMS
             </span>
             <h1 className="mt-4 font-display text-3xl sm:text-5xl font-black uppercase tracking-tight text-ink">
@@ -60,7 +60,7 @@ export default function TermsPage() {
                 1. Acceptance of Terms
               </h2>
               <p className="mt-2 text-sm sm:text-base">
-                By accessing <Link href="https://ganeshnexgen.website" className="text-[#2D8CF0] underline font-bold">https://ganeshnexgen.website</Link> or engaging Ganesh NexGen Solutions for custom software engineering, website development, or automation services, you agree to be bound by these Terms of Service.
+                By accessing <Link href="https://ganeshnexgen.website" className="text-[#1665C1] underline font-bold">https://ganeshnexgen.website</Link> or engaging Ganesh NexGen Solutions for custom software engineering, website development, or automation services, you agree to be bound by these Terms of Service.
               </p>
             </section>
 
@@ -100,8 +100,8 @@ export default function TermsPage() {
               </p>
               <div className="mt-4 rounded-2xl border-2 border-ink bg-[#F8FAFC] p-5">
                 <p className="font-bold text-ink">Ganesh NexGen Solutions</p>
-                <p className="text-sm mt-1">Official Contact Email: <a href="mailto:contact@ganeshnexgen.website" className="text-[#2D8CF0] font-bold">contact@ganeshnexgen.website</a></p>
-                <p className="text-sm mt-1">Official Domain: <a href="https://ganeshnexgen.website" className="text-[#2D8CF0] font-bold">https://ganeshnexgen.website</a></p>
+                <p className="text-sm mt-1">Official Contact Email: <a href="mailto:contact@ganeshnexgen.website" className="text-[#1665C1] font-bold">contact@ganeshnexgen.website</a></p>
+                <p className="text-sm mt-1">Official Domain: <a href="https://ganeshnexgen.website" className="text-[#1665C1] font-bold">https://ganeshnexgen.website</a></p>
               </div>
             </section>
           </div>
