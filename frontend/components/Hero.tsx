@@ -81,17 +81,38 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let timer: NodeJS.Timeout;
-    const initialTimeout = setTimeout(() => {
+    let timer: ReturnType<typeof setInterval> | null = null;
+    let started = false;
+
+    const startRotation = () => {
+      if (started) return;
+      started = true;
       setIndex((prev) => (prev + 1) % PERSONAS.length);
       timer = setInterval(() => {
         setIndex((prev) => (prev + 1) % PERSONAS.length);
-      }, 3500);
-    }, 4500);
+      }, 3200);
+    };
+
+    const onInteract = () => {
+      window.removeEventListener("pointerdown", onInteract);
+      window.removeEventListener("keydown", onInteract);
+      window.removeEventListener("scroll", onInteract);
+      setTimeout(startRotation, 1200);
+    };
+
+    window.addEventListener("pointerdown", onInteract, { passive: true, once: true });
+    window.addEventListener("keydown", onInteract, { passive: true, once: true });
+    window.addEventListener("scroll", onInteract, { passive: true, once: true });
+
+    // Fallback for passive visitors after initial Core Web Vitals LCP window
+    const fallbackTimeout = setTimeout(startRotation, 7500);
 
     return () => {
-      clearTimeout(initialTimeout);
+      clearTimeout(fallbackTimeout);
       if (timer) clearInterval(timer);
+      window.removeEventListener("pointerdown", onInteract);
+      window.removeEventListener("keydown", onInteract);
+      window.removeEventListener("scroll", onInteract);
     };
   }, []);
 
@@ -139,7 +160,7 @@ export default function Hero({ onOpenProjectModal }: HeroProps) {
       {/* Main Hero Container */}
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6">
         {/* Animated Headline with 3D Flip Transitions */}
-        <h1 className="animate-hero-in whitespace-nowrap font-display text-[clamp(1.4rem,7.4vw,6.2rem)] font-black uppercase leading-[1.02] tracking-tight">
+        <h1 className="whitespace-nowrap font-display text-[clamp(1.4rem,7.4vw,6.2rem)] font-black uppercase leading-[1.02] tracking-tight">
           <span className="sr-only">
             Ganesh NexGen Solutions — Custom Software Development, High-Speed Next.js Websites and AI Automation Studio
           </span>
